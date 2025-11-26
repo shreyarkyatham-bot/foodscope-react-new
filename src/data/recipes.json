@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Masala Dosa",
+    "cuisine": "South Indian",
+    "time": "25 minutes",
+    "image": "/images/masala-dosa.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Pizza Margherita",
+    "cuisine": "Italian",
+    "time": "20 minutes",
+    "image": "/images/pizza.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Fried Rice",
+    "cuisine": "Chinese",
+    "time": "45 minutes",
+    "image": "/images/fried rice.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Noodles",
+    "cuisine": "Chinese",
+    "time": "15 minutes",
+    "image": "/images/noodles.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Idli Vada",
+    "cuisine": "South Indian",
+    "time": "15 minutes",
+    "image": "/images/idli vada.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Burger",
+    "cuisine": "American",
+    "time": "12 minutes",
+    "image": "/images/burger.jpg"
+  }
+]
+
+  
