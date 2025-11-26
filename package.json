@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "foodscope-new",
+=======
+  "name": "foodscope-react",
+>>>>>>> c4ae94c6eca0fe1832496e7cf14a643ecf1b91c3
   "version": "0.1.0",
   "private": true,
   "dependencies": {
