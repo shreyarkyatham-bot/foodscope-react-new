@@ -1,6 +1,6 @@
-<<<<<<< HEAD
 import React, { useState } from "react";
 import recipes from "./data/recipes.json";
+import "./App.css";
 
 function App() {
   const [search, setSearch] = useState("");
@@ -50,28 +50,6 @@ function App() {
           </div>
         ))}
       </div>
-=======
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
->>>>>>> c4ae94c6eca0fe1832496e7cf14a643ecf1b91c3
     </div>
   );
 }

@@ -18,7 +18,7 @@
     "name": "Fried Rice",
     "cuisine": "Chinese",
     "time": "45 minutes",
-    "image": "/images/fried rice.jpg"
+    "image": "/images/fried-rice.jpg"
   },
   {
     "id": 4,
@@ -32,7 +32,7 @@
     "name": "Idli Vada",
     "cuisine": "South Indian",
     "time": "15 minutes",
-    "image": "/images/idli vada.jpg"
+    "image": "/images/idli-vada.jpg"
   },
   {
     "id": 6,
@@ -42,5 +42,6 @@
     "image": "/images/burger.jpg"
   }
 ]
+
 
   
